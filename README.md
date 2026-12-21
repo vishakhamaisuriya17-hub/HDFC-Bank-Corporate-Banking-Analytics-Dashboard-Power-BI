@@ -619,6 +619,14 @@ By combining KPI cards, trend charts, product contribution visuals, maps, slicer
 The supplied PBIX provides the report foundation. Adding the original source CSV, verified model relationships, exact DAX definitions, and exported report screenshots will make the repository more complete and reproducible.
 
 ---
+## Author
+
+**Vishakha Maisuriya**
+
+GitHub: [@vishakhamaisuriya17-hub](https://github.com/vishakhamaisuriya17-hub)
+
+Project Repository:
+[HDFC Bank Corporate Banking Analytics Dashboard](https://github.com/vishakhamaisuriya17-hub/HDFC-Bank-Corporate-Banking-Analytics-Dashboard-Power-BI)
 
 <div align="center">
 
