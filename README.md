@@ -66,6 +66,14 @@ The dashboard is structured to support both high-level KPI monitoring and detail
 
 ---
 
+## Power BI Dashboard File
+
+The complete Power BI dashboard file (`.pbix`) is available on Google Drive because of its large file size.
+
+📥 **[Download HDFC Bank Corporate Banking Analytics Dashboard (.pbix)](https://drive.google.com/file/d/1oappeZCENqDl_fTCZuBn6e3P_pfFS3Ll/view?usp=sharing)**
+
+Download the file to explore the interactive dashboard and its DAX measures in Power BI Desktop.
+
 ## 2. Business Problem
 
 Banking performance is measured across several connected areas, including deposits, lending, repayments, and branch activity. Reviewing these areas separately can make it difficult to obtain a consolidated view of performance or identify where deeper analysis is required.
@@ -544,7 +552,7 @@ HDFC-Bank-Corporate-Analytics/
 │
 ├── README.md
 │
-├── PowerBI/
+├── PowerBI(Google Drive link)
 │   └── HDFC BANK PROJECT.pbix
 │
 ├── Dataset/
@@ -561,10 +569,6 @@ HDFC-Bank-Corporate-Analytics/
     ├── 02-loan-portfolio-breakdown.png
     └── 03-branch-performance.png
 ```
-
-Replace `<original-source-file>.csv` with the actual source filename when the dataset is added. Add exported screenshots of the final report pages to make the repository easier to review.
-
-**Data privacy:** Before publishing the PBIX or source data publicly, confirm that the data is synthetic, public, anonymised, or otherwise authorised for disclosure. Do not publish confidential customer, account, transaction, or bank information.
 
 ---
 
