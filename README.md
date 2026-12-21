@@ -145,7 +145,7 @@ The report contains three analytical pages. Each page addresses a different bank
 ## 6. Page 1 — Deposit vs Target Dashboard
 
 ### 1. Deposit vs Target Dashboard
-![Deposit Dashboard](Screenshots/Deposit vs target.png)
+![Deposit Dashboard](Screenshots/Deposit-vs-target.png)
 
 ### Purpose
 
@@ -205,7 +205,7 @@ The page also references the following display measures to provide previous-year
 ## 7. Page 2 — Loan Portfolio Breakdown
 
 ### 2. Loan Portfolio Breakdown
-![Loan Dashboard](Screenshots/02-Loan-Portfolio.png)
+![Loan Dashboard](Screenshots/loan-portfolio.png)
 
 ### Purpose
 
@@ -267,7 +267,7 @@ The report also references:
 ## 8. Page 3 — Branch Performance Dashboard
 
 ### 3. Branch Performance Dashboard
-![Branch Dashboard](Screenshots/03-Branch-Performance.png)
+![Branch Dashboard](Screenshots/branch-performance.png)
 
 ### Purpose
 
