@@ -548,7 +548,13 @@ HDFC-Bank-Corporate-Analytics/
 │   └── HDFC BANK PROJECT.pbix
 │
 ├── Dataset/
-│   └── <original-source-file>.csv
+│   └── BranchDepositTargets.csv
+    └── DimAccount.csv
+    └── DimBranch.csv
+    └── DimDate.csv
+    └── DimProduct.csv
+    └── FactLoanRepayments.csv
+
 │
 └── Screenshots/
     ├── 01-deposit-vs-target.png
